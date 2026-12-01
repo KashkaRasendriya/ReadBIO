@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-server/
+
+# Runtime data & local auth credentials (NEVER commit)
+data/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env*
+!.env.example
+
+# Deployment & tooling caches
+.vercel/
+.vercel
+.vite/
+coverage/
+
+# Internal AI agent workspace files
+.agents/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
